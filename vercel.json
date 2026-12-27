@@ -1,0 +1,5 @@
+{
+  "redirects": [
+    { "source": "/ascii-portrait.html", "destination": "/", "permanent": false }
+  ]
+}
